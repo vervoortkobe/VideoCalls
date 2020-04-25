@@ -1,16 +1,4 @@
-//     navigator.mediaDevices.getUserMedia({
-//      audio: true,
-//      video: true,
-//    }).then(stream => { at line 94
-
-
-
-
-
-
-
-// how did u code this? by urself? no wtf? that would be too difficult, ive never coded with webrtc...
-
+let 
 
 // Generate random room name if needed
 if (!location.hash) {
