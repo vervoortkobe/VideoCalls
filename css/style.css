@@ -69,9 +69,6 @@ canvas {
 
 /* yeah its now centered*/
 
-.ccr {
-}
-
 #create {
   border: none;
   border-radius: 5px;
@@ -154,4 +151,5 @@ canvas {
   border-radius: 13px;
   border: 4px solid white;
   padding: 30px;
+  border-style: double;
 }
