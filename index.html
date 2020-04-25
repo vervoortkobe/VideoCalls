@@ -23,11 +23,11 @@
       url.select();
       document.execCommand("copy");
       
-      copy.style.backgroundColor = "#00ff00";
+      copy.innerHTML = "✔️";
       
       setTimeout(() => {
-        copy.style.backgroundColor = "transparent";
-      }, 3000);
+        copy.innerHTML = "Copy URL"
+      }, 1000);
     }
   </script>
 
@@ -49,6 +49,12 @@
         <video id="remoteVideo" autoplay></video>
           
       </div>      
+<!-- ---------------------------------------------------------------------------------------------------- -->
+      
+  <div id="footer"class="footer">
+    &copy; 2020 • Tsunami#6271 & Noen#3910
+  </div>
+      
 <!-- ---------------------------------------------------------------------------------------------------- -->
        
     </div>

@@ -173,3 +173,9 @@ video {
   right: 350px;
   font-size: 180%;
 }
+
+.footer {
+  top: 0;
+  text-align: center;
+  position: fixed;
+}
