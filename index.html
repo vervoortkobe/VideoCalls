@@ -2,55 +2,64 @@
 <html lang="en">
   <head>
     <title>Video Calls • Home</title>
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <meta name="description" content="A free person-to-person video call app">
-    <meta name="keywords" content="free person to person video call app">
-    
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="shortcut icon" href="https://cdn.glitch.com/94d5c87c-8026-4f2c-aa2d-a187ebbdb717%2Fvideocall_logo.png?v=1587833680962">
-    
-    <script type="text/javascript" src="https://cdn.scaledrone.com/scaledrone.min.js"></script>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no"
+    />
+    <meta name="description" content="A free person-to-person video call app" />
+    <meta name="keywords" content="free person to person video call app" />
+
+    <link rel="stylesheet" href="css/style.css" />
+    <link
+      rel="shortcut icon"
+      href="https://cdn.glitch.com/94d5c87c-8026-4f2c-aa2d-a187ebbdb717%2Fvideocall_logo.png?v=1587833680962"
+    />
+
+    <script
+      type="text/javascript"
+      src="https://cdn.scaledrone.com/scaledrone.min.js"
+    ></script>
     <script src="/script.js" defer></script>
   </head>
-  
+
   <script>
     const copyToClipboard = str => {
       console.log("yeet");
-      const el = document.createElement('textarea');
+      const el = document.createElement("textarea");
       el.value = str;
       document.body.appendChild(el);
       el.select();
-      document.execCommand('copy');
-  <
-        <div id="url" class="url" value="window.location.href"></div>
-      <button id="copy" class="copy" onclick="copyURL()">Copy URL</button>
+      document.execCommand("copy");
+    };
+  </script>
+
+  <body>
+    <!-- particles.js container -->
+    <div id="particles-js">
+      
+<!-- ---------------------------------------------------------------------------------------------------- -->
        
-      
-    <div id="videos" class="videos">
-      
-        <div id="txt" class="txt">Send your URL to a friend to start a video call</
-    
-    <textarea id="textarea"></textarea>
-    
-window.location.href">
-      <button id="copy" class="copy" onclick="copyURL()">Copy URL</button>eo id="remoteVideo" autoplay></video>
+      <div id="videos" class="videos">
+        <div id="txt" class="txt">
+          Send your URL to a friend to start a video call
+        </div>
+        <button id="copy" class="copy" onclick="copyURL()">Copy URL</button>
+        <video id="localVideo" autoplay muted></video>
+        <video id="remoteVideo" autoplay></video>
       </div>
-      
+
+      <textarea id="textarea"></textarea>      
+<!-- ---------------------------------------------------------------------------------------------------- -->
+       
     </div>
-    
-    <textarea id="textarea"></textarea>
-    
-
     <!-- scripts -->
-  
-    
-    <textarea id="textarea"></textarea><script src="js/app.js"></script>
+      <script src="./particles.js"></script>
+      <script src="js/app.js"></script>
 
-    <!-- stats.js -->
-    <script src="js/lib/stats.js"></script>
-    
+      <!-- stats.js -->
+      <script src="js/lib/stats.js"></script>
+    </div>
   </body>
 </html>
-      <button id="copy" class="copy" onclick="copyURL()">Copy URL</button>
