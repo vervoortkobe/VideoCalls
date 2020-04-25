@@ -16,8 +16,6 @@
   </head>
 
   <script>
-    document.getElementById("url").value = window.location.href;
-    
     function copyURL() {
       document.getElementById("url").select();
       document.execCommand("copy");
@@ -33,7 +31,7 @@
       <div id="videos" class="videos">
         
         <div id="title" class="title">
-          Send your URL to a friend to start a video cal<br>
+          Send your URL to a friend to start a video call<br>
         </div>
         <button id="copy" class="copy" onclick="copyURL()">Copy URL</button><br>
         <input id="url">
@@ -52,4 +50,4 @@
     <!-- stats.js -->
     <script src="js/lib/stats.js"></script>
   </body>
-</html
+</html>
