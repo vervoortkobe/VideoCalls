@@ -23,13 +23,11 @@
       url.select();
       document.execCommand("copy");
       
-      copy.innerText = "✔️";
+      copy.style.backgroundColor = "#00ff00";
       
-      function getBack() {
-        copy.innerText = "Copy URL"
-      }
-      
-      setTimeout(getBack(), 3000);
+      setTimeout(() => {
+        copy.style.backgroundColor = "transparent";
+      }, 3000);
     }
   </script>
 
