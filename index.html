@@ -13,29 +13,26 @@
     
     <script type="text/javascript" src="https://cdn.scaledrone.com/scaledrone.min.js"></script>
     <script src="/script.js" defer></script>
-  </head>
-  
-  <script>
-    function copyURL() {
-      let copyText = document.getElementById("url");
-      copyText.select();
-      copyText.setSelectionRange(0, 99999);
-      document.execCommand("copy");
-      alert("copied");
-    } 
-  </script>
-    
-  <body>
-
-    <!-- particles.js container -->
-    <div id="particles-js">
-      
-      
+  </head>  <script>
+    const copyToClipboard = str => {
+      console.log("yeet");
+      const el = document.createElement('textarea');
+      el.value = str;
+      document.body.appendChild(el);
+      el.select();
+      document.execCommand('co
+        <div id="url" class="url" value="window.location.href"></div>
+      <button id="copy" class="copy" onclick="copyURL()">Copy URL</button>
+       
       
     <div id="videos" class="videos">
       
-        <div id="title" class="title">Send your URL to a friend to start a video call</div>
-eo id="remoteVideo" autoplay></video>
+        <div id="txt" class="txt">Send your URL to a friend to start a video call</
+    
+    <textarea id="textarea"></textarea>
+    
+indow.location.href"></div>
+      <button id="copy" class="copy" onclick="copyURL()">Copy URL</button>eo id="remoteVideo" autoplay></video>
       </div>
       
     </div>
@@ -44,8 +41,9 @@ eo id="remoteVideo" autoplay></video>
     
 
     <!-- scripts -->
-  <scrip
-    t src="js/app.js"></script>
+  
+    
+    <textarea id="textarea"></textarea><script src="js/app.js"></script>
 
     <!-- stats.js -->
     <script src="js/lib/stats.js"></script>
