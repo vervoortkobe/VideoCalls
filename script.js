@@ -9,7 +9,7 @@
 
 
 
-// how did u code this? by urself?
+// how did u code this? by urself? no wtf? that would be too difficult, ive never coded with webrtc...
 
 
 // Generate random room name if needed
