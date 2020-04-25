@@ -14,6 +14,21 @@
     <script type="text/javascript" src="https://cdn.scaledrone.com/scaledrone.min.js"></script>
     <script src="/script.js" defer></script>
   </head>
+  
+  <script>
+    function copyURL() {
+      copyToClipboard(window.location.href);
+    }
+    const copyToClipboard = str => {
+  const el = document.createElement('textarea');
+  el.value = str;
+  document.body.appendChild(el);
+  el.select();
+  document.execCommand('copy');
+  document.body.removeChild(el);
+};
+  </script>
+    
   <body>
 
     <!-- particles.js container -->
@@ -22,14 +37,14 @@
       
       
     <div id="videos" class="videos">
+      
         <div id="txt" class="txt">Send your URL to a friend to start a video call</div><br>
         <div id="url" class="url" value="window.location.href"></div>
-      <button 
+      <button id="copy" class="copy" onclick="copyURL()">Copy URL</button>
+      
         <video id="localVideo" autoplay muted></video>
         <video id="remoteVideo" autoplay></video>
       </div>
-      
-      <!-- but how do u get the camera imput come to script.js-->
       
     </div>
     
