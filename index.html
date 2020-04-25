@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
-    <title>Video Calls • Home</title>
+    <title>Video Calls</title>
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
@@ -17,13 +17,20 @@
 
   <script>
     function copyURL() {
-      document.getElementById("url").select();
+      let url = document.getElementById("url");
+      let copy = document.getElementById("copy");
+      
+      url.select();
       document.execCommand("copy");
       
-      alert("You have copied the room URL.");
+      copy.value = "✔️";
+      
+      function getBack() {
+        copy.value = ""
+      }
+      
+      setTimeout()
     }
-    
-    document.getElementById("loadUrl").innerText = document
   </script>
 
   <body>
@@ -35,9 +42,7 @@
       <div id="videos" class="videos">
         
         <div id="title" class="title">Send your room URL to a friend to start a video call</div><br>
-        <p id="loadUrl">
-          Loading URL...
-        </p>
+        
         <button id="copy" class="copy" onclick="copyURL()">Copy URL</button><br>
         <input id="url">
           

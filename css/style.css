@@ -156,6 +156,10 @@ video {
   transition: ease-in-out 0.25s;
 }
 
+.copy:focus {
+  outline: 0;
+}
+
 .you {
   position: fixed;
   top: 120px;
