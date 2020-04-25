@@ -102,8 +102,8 @@ canvas {
 
 .videos {
   text-align: center;
-  heigt: 800px;
-  width: 500px;
+  height: 600px;
+  width: 1200px;
   background: rgba(0, 0, 0, 0.2);
   transition: ease-in-out 0.25s;
   border-radius: 13px;
@@ -116,21 +116,13 @@ canvas {
   transform: translate(-50%, -50%); 
 }
 
-.video1 {
+video {
   max-width: calc(50% - 100px);
   box-sizing: border-box;
   border-radius: 2px;
   padding: 0;
   box-shadow: rgba(156, 172, 172, 0.2) 0px 2px 2px, rgba(156, 172, 172, 0.2) 0px 4px 4px, rgba(156, 172, 172, 0.2) 0px 8px 8px, rgba(156, 172, 172, 0.2) 0px 16px 16px, rgba(156, 172, 172, 0.2) 0px 32px 32px, rgba(156, 172, 172, 0.2) 0px 64px 64px;
-}
-
-.video2 {
-  max-width: calc(50% - 100px);
-  box-sizing: border-box;
-  border-radius: 2px;
-  padding: 0;
-  box-shadow: rgba(156, 172, 172, 0.2) 0px 2px 2px, rgba(156, 172, 172, 0.2) 0px 4px 4px, rgba(156, 172, 172, 0.2) 0px 8px 8px, rgba(156, 172, 172, 0.2) 0px 16px 16px, rgba(156, 172, 172, 0.2) 0px 32px 32px, rgba(156, 172, 172, 0.2) 0px 64px 64px;
-  right: 49%;
+  margin-left: 0px;
 }
 
 .copy {
