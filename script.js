@@ -1,7 +1,3 @@
-let alert = document.getElementById("alert");
-alert.style.display = "none";
-
-
 // Generate random room name if needed
 if (!location.hash) {
     location.hash = Math.floor(Math.random() * 0xFFFFFF).toString(16);

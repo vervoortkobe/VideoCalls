@@ -100,7 +100,7 @@ canvas {
   background-repeat: no-repeat;
 }
 
-.ccr {
+.videos {
   text-align: center;
   heigt: 800px;
   width: 500px;
@@ -116,16 +116,28 @@ canvas {
   transform: translate(-50%, -50%); 
 }
 
-.create {
-  border: none;
-  border-radius: 5px;
-  margin: 10px;
-  cursor: pointer;
-  transition: ease-in-out 0.25s;
-  height: 20px;
-  width: 60px;
+.video1 {
+  max-width: calc(50% - 100px);
+  box-sizing: border-box;
+  border-radius: 2px;
+  padding: 0;
+  box-shadow: rgba(156, 172, 172, 0.2) 0px 2px 2px, rgba(156, 172, 172, 0.2) 0px 4px 4px, rgba(156, 172, 172, 0.2) 0px 8px 8px, rgba(156, 172, 172, 0.2) 0px 16px 16px, rgba(156, 172, 172, 0.2) 0px 32px 32px, rgba(156, 172, 172, 0.2) 0px 64px 64px;
 }
 
-.create:hover {
-  opacity: 70%;
+.video2 {
+  max-width: calc(50% - 100px);
+  box-sizing: border-box;
+  border-radius: 2px;
+  padding: 0;
+  box-shadow: rgba(156, 172, 172, 0.2) 0px 2px 2px, rgba(156, 172, 172, 0.2) 0px 4px 4px, rgba(156, 172, 172, 0.2) 0px 8px 8px, rgba(156, 172, 172, 0.2) 0px 16px 16px, rgba(156, 172, 172, 0.2) 0px 32px 32px, rgba(156, 172, 172, 0.2) 0px 64px 64px;
+  right: 49%;
+}
+
+.copy {
+  position: fixed;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 16px;
+  color: rgba(0, 0, 0, 0.5);
 }
