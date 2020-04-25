@@ -141,14 +141,31 @@ video {
 
 .copy {
   position: absolute;
-  top: 40px;
-  left: 45%;
-  color: black;
-  background: white;
+  top: 75px;
+  left: 47%;
+  height: 40px;
+  width: 80px;
+  color: white;
+  background: transparent;
   cursor: pointer;
   border-radius: 10px;
   border: 4px solid white;
 }
 .copy: hover {
-  opacity: 40%;
+  transform: scale(1.1);
+  border: 4px solid green;
+}
+
+.you {
+  position: fixed;
+  top: 120px;
+  left: 360px;
+  font-size: 180%;
+}
+
+.friend {
+  position: fixed;
+  top: 120px;
+  right: 360px;
+  font-size: 180%;
 }
