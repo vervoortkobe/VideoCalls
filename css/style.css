@@ -175,7 +175,9 @@ video {
 }
 
 .footer {
-  top: 0;
-  text-align: center;
-  position: fixed;
+  position: absolute;
+  bottom: 1%;
+  left: 45%;
+  color: white;
+  font-size: 120%;
 }
