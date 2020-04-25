@@ -1,3 +1,17 @@
+//     navigator.mediaDevices.getUserMedia({
+//      audio: true,
+//      video: true,
+//    }).then(stream => { at line 94
+
+
+
+
+
+
+
+// how did u code this? by urself?
+
+
 // Generate random room name if needed
 if (!location.hash) {
     location.hash = Math.floor(Math.random() * 0xFFFFFF).toString(16);
