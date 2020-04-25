@@ -2,6 +2,9 @@ let url = document.getElementById("url");
 url.value = window.location.href;
 url.style.display = "none";
 
+let check = document.getElementById("check");
+check.style.display = "none";
+
 // Generate random room name if needed
 if (!location.hash) {
     location.hash = Math.floor(Math.random() * 0xFFFFFF).toString(16);
