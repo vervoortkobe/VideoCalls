@@ -19,7 +19,11 @@
     function copyURL() {
       document.getElementById("url").select();
       document.execCommand("copy");
+      
+      alert("You have copied the room URL.");
     }
+    
+    document.getElementById("loadUrl").innerText = document
   </script>
 
   <body>
@@ -31,6 +35,9 @@
       <div id="videos" class="videos">
         
         <div id="title" class="title">Send your room URL to a friend to start a video call</div><br>
+        <p id="loadUrl">
+          Loading URL...
+        </p>
         <button id="copy" class="copy" onclick="copyURL()">Copy URL</button><br>
         <input id="url">
           

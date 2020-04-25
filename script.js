@@ -113,7 +113,7 @@ if (!location.hash) {
       }
     });
   }
-  
+
   function localDescCreated(desc) {
     pc.setLocalDescription(
       desc,
