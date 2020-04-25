@@ -132,7 +132,7 @@ video {
 
 .title {
   position: fixed;
-  top: 20px;
+  top: 25px;
   left: 50%;
   transform: translateX(-50%);
   font-size: 16px;
@@ -140,5 +140,15 @@ video {
 }
 
 .copy {
-  
+  position: absolute;
+  top: 40px;
+  left: 45%;
+  color: black;
+  background: white;
+  cursor: pointer;
+  border-radius: 10px;
+  border: 4px solid white;
+}
+.copy: hover {
+  opacity: 40%;
 }
