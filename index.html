@@ -24,9 +24,9 @@
       document.execCommand("copy");
       
       copy.innerText = "✔️";
-      // imma try my thing
+      
       function getBack() {
-        copy.innerHTML = "Copy URL"
+        copy.innerText = "Copy URL"
       }
       
       setTimeout(getBack(), 3000);
@@ -44,7 +44,6 @@
         <div id="title" class="title">Send your room URL to a friend to start a video call</div><br>
         
         <button id="copy" class="copy" onclick="copyURL()">Copy URL</button><br>
-        <button id="check" class="check" onclick="copyURL()">Copy URL</button><br>
         <input id="url">
           
         <div id="you" class="you">You</div><div id="friend" class="friend">Friend</div>
