@@ -23,13 +23,13 @@
       url.select();
       document.execCommand("copy");
       
-      copy.value = "✔️";
+      copy.innerText = "✔️";
       
       function getBack() {
-        copy.value = ""
+        copy.innerHTML = "Copy URL"
       }
       
-      setTimeout()
+      setTimeout(getBack(), 3000);
     }
   </script>
 
