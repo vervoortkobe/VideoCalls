@@ -94,7 +94,7 @@ canvas {
   width: 100%;
   height: 100%;
   background-color: ;
-  background-image: url('https://cdn.glitch.com/94d5c87c-8026-4f2c-aa2d-a187ebbdb717%2Fbackgrounder.png?v=1587833740793');
+  /* background-image: url('https://cdn.glitch.com/94d5c87c-8026-4f2c-aa2d-a187ebbdb717%2Fbackgrounder.png?v=1587833740793'); */
   background-size: cover;
   background-position: 50% 50%;
   background-repeat: no-repeat;
@@ -142,16 +142,15 @@ video {
 .copy {
   position: absolute;
   top: 75px;
-  left: 52.5%;
+  left: 54%;
   height: 40px;
   width: 80px;
   color: white;
   background: transparent;
   cursor: pointer;
-  border-radius: 10px;
   border: 2px solid white;
   border-top-right-radius: 10px;
-  border-bottom-left-radius: 40%;
+  border-bottom-right-radius: 10px;
 }
 
 .copy:hover {
@@ -165,14 +164,14 @@ video {
 .url {
   position: absolute;
   top: 75px;
-  left: 38%;
+  left: 39.5%;
   height: 34px;
   width: 180px;
   color: white;
   background: transparent;
-  border-radius: 10px;
   border: 2px solid white;
-  padding: 2px;
+  border-top-left-radius: 10px;
+  border-bottom-left-radius: 10px;
 }
 
 .you {
