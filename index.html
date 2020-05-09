@@ -19,8 +19,9 @@
       let url = document.getElementById("url");
       let copy = document.getElementById("copy");
       
-      url.select();
-      document.execCommand("copy");
+      location.reload()
+      .then(url.select())
+      .then(document.execCommand("copy"));
       
       copy.innerHTML = "✔️";
       
@@ -42,7 +43,10 @@
         
         <button id="copy" class="copy" onclick="copyURL()">Copy URL</button><br>
         <input id="url" class="url">
-          
+        <a href="https://video-calls.glitch.me">
+          <button id="newRoom" class="newRoom">New Room</button>
+        </a>
+        
         <div id="you" class="you">You</div><div id="friend" class="friend">Friend</div>
         <video id="localVideo" autoplay muted></video>
         <video id="remoteVideo" autoplay></video>
