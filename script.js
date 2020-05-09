@@ -1,6 +1,5 @@
 let url = document.getElementById("url");
 url.value = window.location.href;
-url.style.display = "none";
 
 // Generate random room name if needed
 if (!location.hash) {
