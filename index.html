@@ -16,12 +16,13 @@
 
   <script>
     function copyURL() {
+      location.reload();
+      
       let url = document.getElementById("url");
       let copy = document.getElementById("copy");
       
-      location.reload()
-      .then(url.select())
-      .then(document.execCommand("copy"));
+      url.select();
+      document.execCommand("copy");
       
       copy.innerHTML = "✔️";
       

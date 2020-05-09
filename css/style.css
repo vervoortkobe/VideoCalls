@@ -142,7 +142,7 @@ video {
 .copy {
   position: absolute;
   top: 75px;
-  left: 54%;
+  left: 33.5%;
   height: 40px;
   width: 80px;
   color: white;
@@ -154,17 +154,13 @@ video {
 }
 
 .copy:hover {
-  background-color: rgba(0, 0, 0, 0.4)
-}
-
-.copy:focus {
-  outline: 0;
+  background-color: rgba(0, 0, 0, 0.4);
 }
 
 .url {
   position: absolute;
   top: 75px;
-  left: 39.5%;
+  left: 19%;
   height: 34px;
   width: 180px;
   color: white;
@@ -177,13 +173,18 @@ video {
 .newRoom {
   position: absolute;
   top: 75px;
-  left: 65%;
-  height: 34px;
+  left: 66.5%;
+  height: 40px;
   width: 80px;
   color: white;
   background: transparent;
+  cursor: pointer;
   border: 2px solid white;
   border-radius: 10px;
+}
+
+.newRoom:hover {
+  background-color: rgba(0, 0, 0, 0.4);
 }
 
 .you {
